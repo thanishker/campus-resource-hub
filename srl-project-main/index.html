@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Campus Resource Hub · SRM University–AP</title>
+    <meta name="description" content="A student-built demo for exploring campus resources, events and services at SRM University–AP.">
+    <meta name="referrer" content="no-referrer">
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+    <link rel="icon" href="assets/images/favicon.svg">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="page" id="login" aria-labelledby="login-heading">
+        <header class="masthead">
+          <div class="brand"><span class="logo" aria-hidden="true"></span> SRM University–AP <small>Campus Resource Hub</small></div>
+          <span>Student access &nbsp; / &nbsp; 01</span>
+        </header>
+
+        <div class="gate">
+          <div class="studio">
+            <div class="studio-heading">
+              <p class="eyebrow">The Avatar Studio</p>
+              <h1>Make it yours.</h1>
+            </div>
+            <img class="rug" src="assets/images/rug.svg" alt="">
+            <svg class="avatar" role="img" aria-label="Your student avatar"><use href="#student"/></svg>
+            <div class="controls">
+              <div data-feature="hair">
+                <button aria-label="Previous hair">‹</button>
+                <button aria-label="Next hair">›</button>
+                <output>01 / 08</output>
+              </div>
+              <div data-feature="expression">
+                <button aria-label="Previous expression">‹</button>
+                <button aria-label="Next expression">›</button>
+                <output>01 / 06</output>
+              </div>
+              <div data-feature="skin">
+                <button aria-label="Previous skin tone">‹</button>
+                <button aria-label="Next skin tone">›</button>
+                <output>01 / 06</output>
+              </div>
+              <div data-feature="outfit">
+                <button aria-label="Previous outfit">‹</button>
+                <button aria-label="Next outfit">›</button>
+                <output>01 / 05</output>
+              </div>
+            </div>
+            <p class="hint">Try the arrows to change your look</p>
+          </div>
+
+          <form id="login-form" class="paper" autocomplete="off">
+            <p class="eyebrow">01 &nbsp;/&nbsp; Campus gate</p>
+            <h2 id="login-heading">Student Login</h2>
+            <p>Your campus, one little street.</p>
+            <label for="student-id">Demo ID or email</label>
+            <input id="student-id" value="AP26000000000" required maxlength="80"
+                   spellcheck="false" aria-describedby="id-hint">
+            <small id="id-hint" role="status">Use the sample ID above. Keep personal details private.</small>
+            <label for="access">Access mode</label>
+            <input id="access" value="Demo · No password needed" readonly>
+            <button class="primary">Enter Campus <span>→</span></button>
+            <small>Preview only. No university account is connected.</small>
+          </form>
+        </div>
+      </section>
+
+      <section class="page" id="welcome" aria-labelledby="welcome-title">
+        <header class="masthead">
+          <div class="brand"><span class="logo" aria-hidden="true"></span> SRM University–AP <small>Campus Resource Hub</small></div>
+        </header>
+        <div class="sky">
+          <p class="eyebrow">SRM University–AP &nbsp; / &nbsp; Campus Resource Hub</p>
+          <h1 id="welcome-title">Welcome!</h1>
+          <p>Your campus is just around the corner.</p>
+          <div class="pass-row">
+            <svg class="avatar" aria-hidden="true"><use href="#student"/></svg>
+            <article class="pass paper">
+              <h2 class="eyebrow">Student Pass</h2>
+              <dl>
+                <dt>Student ID</dt>
+                <dd id="pass-id">AP26000000000</dd>
+                <dt>Batch</dt>
+                <dd id="batch">2026</dd>
+              </dl>
+              <a href="#login">Edit avatar ↗</a>
+            </article>
+          </div>
+          <a class="primary" href="#street">Let’s explore <span>→</span></a>
+        </div>
+      </section>
+
+      <section id="street" class="page" aria-labelledby="street-title">
+        <header class="masthead">
+          <a href="#welcome" class="brand"><span class="logo" aria-hidden="true"></span> SRM University–AP &nbsp; / &nbsp; Campus Resource Hub</a>
+          <details>
+            <summary>06 Stops &nbsp; • &nbsp; Campus map</summary>
+            <nav aria-label="Jump to a stop">
+              <button>Resources</button>
+              <button>Events</button>
+              <button>Opportunities</button>
+              <button>Contacts</button>
+              <button>Library</button>
+              <button>Clinic</button>
+            </nav>
+          </details>
+          <a class="pass-badge" href="#welcome" aria-label="View student pass">
+            <svg class="avatar" aria-hidden="true"><use href="#student"/></svg>
+          </a>
+        </header>
+        <div class="promenade">
+          <div class="street-heading">
+            <h1 id="street-title">Campus Promenade</h1>
+            <p>Move or tap along the path. Select a storefront to enter.</p>
+            <p class="mobile">Books, events, and campus services.</p>
+            <a href="#welcome" aria-label="View student pass">
+              <svg class="avatar" aria-hidden="true"><use href="#student"/></svg>
+            </a>
+          </div>
+          <div class="path">
+            <nav class="stores" aria-label="Campus stores">
+              <a class="shop resources" href="#resources">
+                <svg aria-hidden="true" viewBox="0 0 240 306">
+                  <use href="#building"/>
+                  <use href="#book" x="72" y="247"/>
+                </svg>
+                <strong>Resources</strong>
+                <span>01 &nbsp; / &nbsp; Bookshop</span>
+              </a>
+              <a class="shop events" href="#events">
+                <svg aria-hidden="true" viewBox="0 0 240 306">
+                  <use href="#building"/>
+                  <use href="#letter" x="72" y="247"/>
+                </svg>
+                <strong>Events</strong>
+                <span>02 &nbsp; / &nbsp; Postroom</span>
+              </a>
+              <a class="shop opportunities" href="#opportunities">
+                <svg aria-hidden="true" viewBox="0 0 240 306">
+                  <use href="#building"/>
+                  <use href="#cup" x="72" y="247"/>
+                </svg>
+                <strong>Opportunities</strong>
+                <span>03 &nbsp; / &nbsp; Learning Café</span>
+              </a>
+              <a class="shop contacts" href="#contacts">
+                <svg aria-hidden="true" viewBox="0 0 240 306">
+                  <use href="#building"/>
+                  <use href="#phone" x="72" y="247"/>
+                </svg>
+                <strong>Contacts</strong>
+                <span>04 &nbsp; / &nbsp; Phone Booth</span>
+              </a>
+              <a class="shop library" href="https://www.srmap.edu.in/life-at-srmap/library/" target="_blank" rel="noopener noreferrer">
+                <svg aria-hidden="true" viewBox="0 0 240 306">
+                  <use href="#building"/>
+                  <use href="#book" x="72" y="247"/>
+                </svg>
+                <strong>Library</strong>
+                <span>05 &nbsp; / &nbsp; Central Library</span>
+              </a>
+              <a class="shop clinic" href="#clinic">
+                <svg aria-hidden="true" viewBox="0 0 240 306">
+                  <use href="#building"/>
+                  <use href="#cross" x="72" y="247"/>
+                </svg>
+                <strong>Clinic</strong>
+                <span>06 &nbsp; / &nbsp; Health Centre</span>
+              </a>
+            </nav>
+            <svg class="avatar walker" viewBox="0 0 174 316" aria-hidden="true">
+              <g stroke="#403329" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+                <ellipse cx="89" cy="306" rx="63" ry="8" fill="#624230" opacity=".15" stroke="none"/>
+                <use class="leg" href="#left-leg"/>
+                <use class="leg opposite" href="#right-leg"/>
+                <g class="body">
+                  <use href="#back-hair"/>
+                  <use class="arm" href="#left-arm"/>
+                  <use class="arm opposite" href="#right-arm"/>
+                  <use href="#student-body"/>
+                  <use href="#student-head"/>
+                </g>
+              </g>
+            </svg>
+          </div>
+          <div class="street-controls">
+            <nav class="pebbles" aria-label="Jump to a storefront"></nav>
+            <h2 class="mobile">One street, six stops.</h2>
+            <button aria-label="Previous stop">←</button>
+            <button aria-label="Next stop">→</button>
+            <p class="mobile">Swipe to browse. Tap the path to walk.<br>Tap a storefront to visit.</p>
+          </div>
+          <div id="notice" role="status"></div>
+        </div>
+
+        <!-- The six shops share this drawing. CSS changes the colours and opens the door. -->
+        <svg class="artwork" aria-hidden="true">
+          <defs>
+            <pattern id="stripes" width="34" height="18" patternUnits="userSpaceOnUse">
+              <path fill="#fffdf8" d="M4 0h14v18H4z"/>
+            </pattern>
+            <g id="window">
+              <path fill="#dce5e4" d="M0 58V20a20 20 0 0 1 40 0V58Z"/>
+              <path stroke="white" d="M4 38 14 19M25 18l7-13" stroke-width="3"/>
+              <path d="M20 0V58M0 25H40M0 40H40" stroke-width="1.2"/>
+            </g>
+            <g id="plant">
+              <path fill="#87966b" d="M0 15Q-3 6 3 6Q6-6 13 5Q23 5 20 16Z"/>
+              <path fill="#c3957b" d="M1 15H20L16 28H5Z"/>
+            </g>
+            <g id="building" fill="none" stroke="#3c352e" stroke-width="1.8">
+              <path fill="#b58e69" d="M124 2h19v19h-19z"/>
+              <path fill="var(--house)" d="M9 46H232V290H9Z"/>
+              <path fill="var(--roof)" class="roof-flat" d="M2 55 24 11H215L238 55Z"/>
+              <path fill="var(--roof)" class="roof-peak" d="M2 50 116 1 232 50Z"/>
+              <path stroke="#a88c6a" stroke-width="1.5" d="M16 65H224M15 111H32M194 111H224M21 119H65M17 129H224M10 230H70M208 242H232"/>
+              <use href="#window" x="31" y="78"/>
+              <use href="#window" x="98" y="78"/>
+              <use href="#window" x="165" y="78"/>
+              <rect x="17" y="147" width="206" height="46" rx="4" fill="#fffdf8"/>
+              <rect x="13" y="197" width="214" height="18" rx="3" fill="var(--roof)"/>
+              <rect x="13" y="197" width="214" height="18" rx="3" fill="url(#stripes)"/>
+              <rect x="21" y="223" width="100" height="61" rx="3" fill="#e7e4ce"/>
+              <path stroke="#927b60" d="M72 224V284M21 271H121"/>
+              <path fill="#c5a88c" d="M4 289H236V304H4Z"/>
+              <use href="#plant" x="11" y="265"/>
+              <use href="#plant" x="217" y="265"/>
+              <path fill="#4e4138" d="M137 224h63v70h-63Z"/>
+              <g class="door-closed">
+                <path fill="var(--roof)" d="M137 224h63v70h-63Z"/>
+                <path fill="#c3d6d8" d="M143 230h51v58h-51Z"/>
+                <path d="M143 261H194M169 231V261"/>
+                <circle fill="#c6a46c" cx="187" cy="269" r="3"/>
+              </g>
+              <g class="door-open">
+                <path fill="var(--roof)" d="M138 226 177 239V288L138 294Z"/>
+                <path d="M144 237 172 246M144 262 173 266"/>
+                <circle fill="#c6a46c" cx="171" cy="269" r="3"/>
+              </g>
+            </g>
+            <g fill="none" stroke="currentColor" stroke-width="1.6">
+              <path id="book" d="M0-10Q-10-16-21-13V10Q-9 8 0 13Q9 8 19 10V-13Q10-16 0-10ZM0-10V13M-16-6l9 2m-9 4 9 2M5-4l9-2M5 2l9-2"/>
+              <path id="letter" d="M-21-12h40v26h-40ZM-21-12-1 3 19-12"/>
+              <path id="cup" d="M-19-4H10Q11 14-3 13Q-18 15-19-4ZM10-2Q27-6 17 4L10 6M-20 17H14M-11-8q-6-6 0-10M-2-8q-6-6 0-10"/>
+              <path id="phone" d="M-15-15Q-30-12-7 12Q8 27 15 16L9 6 2 10-9-4-6-9Z"/>
+              <path id="cross" d="M-5-16H6V-6H16V5H6V16H-5V5H-16V-6H-5Z"/>
+            </g>
+          </defs>
+        </svg>
+      </section>
+
+      <section id="resources" class="page room resources">
+        <header class="masthead">
+          <a href="#street">← Street</a>
+          <span>SRM University–AP &nbsp; / &nbsp; Campus Resource Hub</span>
+          <span>Stop 01 &nbsp; / &nbsp; Resources</span>
+        </header>
+        <div class="interior">
+          <div class="intro">
+            <p class="eyebrow">The student shelf</p>
+            <h1>Resources <br>Bookshop</h1>
+            <p>Pull a volume from the shelf to find a campus tool or study resource.</p>
+            <span>01–06 &nbsp;/&nbsp; Campus volumes</span>
+          </div>
+          <div class="bookcase">
+            <div class="shelf">
+              <button><strong>CAP Outpass</strong>Volume 01</button>
+              <button><strong>SRM-AP<br>Helpdesk</strong>Volume 02</button>
+              <button><strong>Central<br>Library</strong>Volume 03</button>
+            </div>
+            <div class="shelf">
+              <button><strong>Study<br>Materials</strong>Volume 04</button>
+              <button><strong>Web Dev<br>Basics</strong>Volume 05</button>
+              <button><strong>Student<br>Handbook</strong>Volume 06</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="events" class="page room events">
+        <header class="masthead">
+          <a href="#street">← Street</a>
+          <span>SRM University–AP &nbsp; / &nbsp; Campus Resource Hub</span>
+          <span>Stop 02 &nbsp; / &nbsp; Events</span>
+        </header>
+        <div class="interior">
+          <div class="intro">
+            <p class="eyebrow">The campus post</p>
+            <h1>Events <br>Postroom</h1>
+            <p>Pick a sealed envelope to see what’s happening around campus.</p>
+            <span>01–06 &nbsp;/&nbsp; Sealed envelopes</span>
+          </div>
+          <div class="postroom">
+            <button>Events Portal</button>
+            <button>Hackathons</button>
+            <button>Workshops</button>
+            <button>Club Fests</button>
+            <button>Deadlines</button>
+            <button data-calendar>Campus Calendar</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="opportunities" class="page room opportunities">
+        <header class="masthead">
+          <a href="#street">← Street</a>
+          <span>SRM University–AP &nbsp; / &nbsp; Campus Resource Hub</span>
+          <span>Stop 03 &nbsp; / &nbsp; Opportunities</span>
+        </header>
+        <div class="interior">
+          <div class="intro">
+            <p class="eyebrow">The learning menu</p>
+            <h1>Opportunities <br>Café</h1>
+            <p>Choose a treat to discover a way to learn beyond the classroom.</p>
+            <span>01–05 &nbsp;/&nbsp; Fresh from the counter</span>
+          </div>
+          <div class="cafe">
+            <h2>Today’s learning menu &nbsp; ✦</h2>
+            <div class="counter">
+              <button>
+                <img src="assets/images/espresso.svg" alt="">
+                <span>Labs</span>
+              </button>
+              <button>
+                <img src="assets/images/matcha.svg" alt="">
+                <span>Clubs</span>
+              </button>
+              <button>
+                <img src="assets/images/croissant.svg" alt="">
+                <span>Workshops</span>
+              </button>
+              <button>
+                <img src="assets/images/cupcake.svg" alt="">
+                <span>Internships</span>
+              </button>
+              <button>
+                <img src="assets/images/teapot.svg" alt="">
+                <span>Lectures</span>
+              </button>
+            </div>
+            <div class="cabinet" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contacts" class="page room contacts">
+        <header class="masthead">
+          <a href="#street">← Street</a>
+          <span>SRM University–AP &nbsp; / &nbsp; Campus Resource Hub</span>
+          <span>Stop 04 &nbsp; / &nbsp; Contacts</span>
+        </header>
+        <div class="interior">
+          <div class="intro">
+            <p class="eyebrow">The campus directory</p>
+            <h1>Contacts <br>Booth</h1>
+            <p>Use the telephone book’s side tabs to find emergency numbers and campus teams.</p>
+            <span>01–08 &nbsp;/&nbsp; Indexed pages</span>
+          </div>
+          <div class="booth">
+            <h2>✦ &nbsp; Campus Telephone &nbsp; ✦</h2>
+            <div class="receiver" aria-hidden="true">
+              <i></i><i></i><i></i>
+              <img src="assets/images/telephone.svg" alt="">
+            </div>
+            <div class="directory">
+              <aside>
+                <p class="eyebrow">SRM AP</p>
+                <h3>General &amp; Emergency Contacts</h3>
+                <p class="eyebrow">Campus telephone book</p>
+                <em>Vol. 01</em>
+              </aside>
+              <article aria-live="polite">
+                <p class="eyebrow" id="page-number">01 / 08</p>
+                <div id="entries"></div>
+              </article>
+              <nav aria-label="Directory pages">
+                <button>Medical</button>
+                <button>Security &amp; fire</button>
+                <button>Maintenance</button>
+                <button>ITKM</button>
+                <button>Admissions</button>
+                <button>Faculty</button>
+                <button>Hostels</button>
+                <button>About Hub</button>
+              </nav>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="clinic" class="page room clinic">
+        <header class="masthead">
+          <a href="#street">← Street</a>
+          <span>SRM University–AP &nbsp; / &nbsp; Campus Resource Hub</span>
+          <span>Stop 06 &nbsp; / &nbsp; Clinic</span>
+        </header>
+        <div class="interior">
+          <div class="intro">
+            <p class="eyebrow">Student health</p>
+            <h1>Campus <br>Clinic</h1>
+            <p>Check the doctor’s board or visit the pharmacy counter.</p>
+            <span>02 stations &nbsp;/&nbsp; Ask at reception</span>
+          </div>
+          <button class="doctor">
+            <span class="eyebrow">Doctor timings</span>
+            <span class="script">At the clinic</span>
+            <strong>Check at reception</strong>
+            <b>Consultations</b>
+            Confirm today’s schedule on arrival.
+            <b>After-hours care</b>
+            Ask reception for the campus procedure.
+          </button>
+          <div class="pharmacy">
+            <form id="search" autocomplete="off">
+              <label for="medicine" class="eyebrow">Demo pharmacy stock</label>
+              <h2>Look up an item</h2>
+              <input type="search" id="medicine" placeholder="Medicine name…" maxlength="80">
+              <button class="primary">Search →</button>
+              <small>Demo lookup</small>
+            </form>
+            <div class="cabinet"><i>Pharmacy</i></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Only the selected card is copied into the dialog. -->
+    <template id="spread">
+      <section>
+        <p class="eyebrow">The student shelf</p>
+        <h2></h2>
+        <b></b>
+        <small></small>
+      </section>
+      <section>
+        <h3>What’s inside</h3>
+        <p class="description"></p>
+        <footer>
+          <a class="primary" target="_blank" rel="noopener noreferrer"></a>
+          <a href="https://www.srmap.edu.in/sitemap/" target="_blank" rel="noopener noreferrer">University sitemap ↗</a>
+        </footer>
+      </section>
+    </template>
+
+    <template id="ticket">
+      <section>
+        <p class="eyebrow">SRM University–AP &nbsp; / &nbsp; Event ticket</p>
+        <h2></h2>
+        <b></b>
+        <p class="description"></p>
+        <a href="https://events.srmap.edu.in/" target="_blank" rel="noopener noreferrer">Event listings ↗</a>
+        <button class="plan-event">+ Add to my calendar</button>
+        <small>Category guide &nbsp; / &nbsp; Confirm with organiser</small>
+      </section>
+      <aside>✦<b>Postroom</b><small></small></aside>
+    </template>
+
+    <template id="calendar">
+      <section class="planner">
+        <h3>My events</h3>
+        <ul></ul>
+        <form autocomplete="off">
+          <input name="title" aria-label="Event name" placeholder="Event name" pattern=".*\S.*" required maxlength="64">
+          <input name="when" aria-label="Date and time" type="datetime-local" required>
+          <input name="venue" aria-label="Venue" placeholder="Venue" pattern=".*\S.*" required maxlength="64">
+          <button class="primary">+ Add event</button>
+        </form>
+        <p role="status">Events stay in this tab. Closing it clears the list.</p>
+      </section>
+    </template>
+
+    <template id="recipe">
+      <section>
+        <p class="eyebrow">Fresh from the learning café</p>
+        <h2></h2>
+        <b></b>
+        <h3>How to get started</h3>
+        <p class="description"></p>
+        <small></small>
+      </section>
+    </template>
+
+    <template id="hours">
+      <section>
+        <p class="eyebrow">Campus clinic &nbsp; / &nbsp; Doctor timings</p>
+        <h2>At the clinic</h2>
+        <p>Outpatient consultations run from 9 AM to 6 PM on university working days.</p>
+        <p>Emergency care and ambulance service are available 24/7. Call <a href="tel:08632343052">0863-2343052</a>.</p>
+        <a href="https://www.srmap.edu.in/health-centre/" target="_blank" rel="noopener noreferrer">Health Centre ↗</a>
+      </section>
+    </template>
+
+    <template id="stock">
+      <section>
+        <p class="eyebrow">Campus clinic &nbsp; / &nbsp; Pharmacy</p>
+        <h2>Confirm at the counter</h2>
+        <p>This prototype uses simulated inventory. Please ask the campus pharmacy to confirm availability.</p>
+        <ul class="stock"></ul>
+      </section>
+    </template>
+
+    <dialog aria-labelledby="detail-title">
+      <form method="dialog"><button aria-label="Close">×</button></form>
+      <div id="detail"></div>
+    </dialog>
+
+    <!-- The same drawing is used in the studio, on the pass and on the street. -->
+    <svg class="artwork" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <linearGradient id="chestnut" x2=".8" y2=".9">
+          <stop stop-color="#a16d4f"/>
+          <stop offset="1" stop-color="#674435"/>
+        </linearGradient>
+        <linearGradient id="denim" x2=".9" y2=".7">
+          <stop stop-color="#608397"/>
+          <stop offset="1" stop-color="#46616e"/>
+        </linearGradient>
+
+        <!-- The studio and the walker use the same drawing and joint positions. -->
+        <g id="left-leg">
+          <path fill="var(--skin)" d="M53 232H86L75 298H53Z"/>
+          <path class="trousers" fill="var(--pants)" d="M52 227H88L77 294H48Z"/>
+          <path fill="#725141" d="M53 291Q63 295 75 291L76 306Q69 311 39 308Q33 306 39 300L50 294Z"/>
+          <path d="M38 304Q53 307 75 303" stroke="#ae8b72" fill="none"/>
+        </g>
+        <g id="right-leg">
+          <path fill="var(--skin)" d="M88 232H121V298H99Z"/>
+          <path class="trousers" fill="var(--pants)" d="M86 227H122L126 294H97Z"/>
+          <path fill="#725141" d="M121 291Q111 295 99 291L98 306Q105 311 135 308Q141 306 135 300L124 294Z"/>
+          <path d="M136 304Q121 307 99 303" stroke="#ae8b72" fill="none"/>
+        </g>
+
+        <g id="left-arm">
+          <path fill="var(--skin)" d="M29 195L15 217C8 229 24 237 32 225L46 203Z"/>
+          <path fill="var(--shirt)" d="M68 150C41 150 39 172 21 205L41 215L65 180"/>
+          <path stroke="#765244" opacity=".48" fill="none" d="M24 200L43 210"/>
+        </g>
+        <g id="right-arm">
+          <use href="#left-arm" transform="translate(174) scale(-1 1)"/>
+        </g>
+
+        <g id="student-body">
+          <path class="trousers" fill="var(--pants)" d="M52 211H122L124 239Q87 235 50 239Z"/>
+          <path class="skirt" fill="url(#denim)" d="M51 211H123L138 269Q87 282 36 269Z"/>
+          <path fill="var(--skin)" d="M69 129H105V169H69Z"/>
+          <path fill="var(--shirt)" d="M48 159Q55 150 70 149Q87 167 104 149Q119 150 126 159L122 186V217Q87 225 52 217V186Z"/>
+          <path fill="var(--shirt)" stroke="none" d="M45 165L51 157L57 163V185L49 192ZM129 165L123 157L117 163V185L125 192Z"/>
+          <path fill="none" stroke="#765244" opacity=".42" d="M68 153Q87 174 106 153"/>
+          <path class="jacket" fill="#f8dfbb" d="M73 153Q87 164 101 153L105 220Q87 223 69 220Z"/>
+          <path class="overalls" fill="#486989" d="M54 155L62 152L67 182H107L112 152L120 155L116 191L122 224H52L58 191Z"/>
+          <path class="overalls" fill="none" stroke="#f6d8a5" d="M76 193H98V204Q87 213 76 204Z"/>
+          <path class="tunic" fill="#b99ab9" d="M52 211Q87 217 122 211L139 256Q87 269 35 256Z"/>
+        </g>
+
+        <g id="student-head">
+          <g fill="var(--skin)">
+            <path d="M27 88C4 81 10 117 32 115M147 88C170 81 164 117 142 115"/>
+            <path d="M23 85C23 41 49 25 87 25S151 41 151 85C151 127 124 146 87 146S23 127 23 85Z"/>
+          </g>
+          <g stroke="none">
+            <ellipse cx="48" cy="113" rx="10" ry="5" fill="#e88174" opacity=".58"/>
+            <ellipse cx="126" cy="113" rx="10" ry="5" fill="#e88174" opacity=".58"/>
+            <defs>
+              <g id="eye" stroke="none">
+                <ellipse rx="6.2" ry="7.7" fill="#352824"/>
+                <circle cx="-1.9" cy="-2.6" r="2" fill="#fffaf0"/>
+              </g>
+              <g id="eyes">
+                <use href="#eye" x="57" y="98"/>
+                <use href="#eye" x="117" y="98"/>
+              </g>
+            </defs>
+          </g>
+          <g fill="none" stroke="#392723" stroke-width="3.1">
+            <defs><path id="grin" d="M79 116Q87 126 95 116"/></defs>
+            <g class="smile"><use href="#eyes"/><use href="#grin"/></g>
+            <g class="laugh">
+              <path d="M48 98Q57 87 66 98M108 98Q117 87 126 98"/>
+              <path d="M77 114Q87 117 97 114Q88 133 77 114Z" fill="#b45b54" stroke-width="2"/>
+            </g>
+            <g class="wink">
+              <use href="#eye" x="57" y="98" stroke="none"/>
+              <path d="M109 99Q117 91 125 98"/>
+              <use href="#grin"/>
+            </g>
+            <g class="dizzy">
+              <path id="spiral" d="M57 98c-1-4-7 1-3 4s12-2 8-9-17-3-14 8q2 8 13 7" stroke-width="2.5"/>
+              <use href="#spiral" x="60"/>
+              <path d="M78 119q4-6 9 0t9 0"/>
+            </g>
+            <g class="surprise">
+              <use href="#eyes"/>
+              <path d="M48 85q7-5 14-3M112 82q7-2 14 3" stroke-width="2"/>
+              <ellipse cx="87" cy="119" rx="5" ry="6" fill="#96504a"/>
+            </g>
+            <g class="glasses">
+              <use href="#eyes"/>
+              <use href="#grin"/>
+              <circle cx="57" cy="98" r="16"/>
+              <circle cx="117" cy="98" r="16"/>
+              <path d="M73 96Q87 90 101 96"/>
+            </g>
+          </g>
+
+          <g class="bob" fill="url(#chestnut)">
+            <path d="M87 6C45 0 6 31 6 84Q6 131 34 149Q40 152 39 144L36 87Q64 83 95 58Q116 80 138 87L135 144Q134 152 140 149Q168 131 168 84C168 31 129 0 87 6Z"/>
+            <path d="M20 69Q26 32 59 23M71 65Q91 54 98 33M93 17Q132 20 148 52" stroke="#dba580" opacity=".62" fill="none"/>
+          </g>
+          <g class="crop" fill="#503631">
+            <path d="M23 94C-1 58 19 15 49 20Q69 1 93 12Q126 1 140 24C168 28 166 71 151 94L143 75Q104 76 78 54Q55 79 31 77Z"/>
+            <path d="M31 53Q45 25 69 29M81 35Q102 56 134 57" stroke="#926353" fill="none"/>
+          </g>
+          <g class="bangs" fill="#773f35">
+            <path d="M36 145Q4 135 8 70Q12 6 87 6Q162 6 166 70Q170 135 138 145L139 74Q125 81 94 76L89 64L86 76Q49 81 35 74Z"/>
+            <path d="M31 62Q37 31 58 22M63 65Q65 35 76 24M110 22Q132 39 134 62" stroke="#b36e58" fill="none"/>
+          </g>
+          <g class="braids" fill="#513428">
+            <path d="M24 94Q-4 61 29 28Q52 4 87 12Q122 4 145 28Q178 61 150 94Q108 81 87 55Q66 81 24 94Z"/>
+            <path id="braid" d="M19 82q-10 7-2 18-9 10-3 17-6 9 0 17-6 9 1 17l-3 17 9-5 6 7-2-18q9-10 1-18 8-10 1-17 7-9 1-17 7-9-1-16Z"/>
+            <use href="#braid" transform="translate(174) scale(-1 1)"/>
+            <path d="M14 151h13m120 0h13" stroke="#d48a63" stroke-width="5"/>
+            <path d="M30 66Q68 45 79 26M95 26Q106 45 144 66" stroke="#8b5945" fill="none"/>
+          </g>
+          <g class="curls" fill="#382927">
+            <path d="M23 91Q0 85 10 62Q-1 40 21 34Q17 11 45 16Q56 -2 80 10Q97 -2 110 12Q133 3 140 23Q168 23 161 49Q180 68 151 92L140 68Q120 81 110 63Q92 85 73 65Q54 84 38 68Z"/>
+            <path d="M28 49q5-16 20-9M57 35q8-14 23-5M99 34q7-13 21-4M127 49q9-9 17 1" stroke="#795545" fill="none"/>
+          </g>
+          <g class="long" fill="#744839">
+            <path d="M16 95C4 25 48 7 85 10C131 4 166 39 158 94L141 125L138 82Q97 73 82 49Q69 71 35 85L33 127Z"/>
+            <path d="M28 69Q36 32 64 28M88 27Q113 57 130 58" stroke="#c58762" fill="none"/>
+          </g>
+          <g class="sweep" fill="#303039">
+            <path d="M24 93C12 74 4 52 22 34L10 31Q31 11 61 15Q98 -3 129 20Q158 29 159 57L151 95L139 71Q117 60 112 47Q81 79 42 76L51 64L31 77Z"/>
+            <path d="M41 38Q72 19 97 26M62 57L84 44" stroke="#666173" fill="none"/>
+          </g>
+          <g class="buns" fill="#58352c">
+            <path d="M24 92Q6 56 32 32Q85 -2 142 32Q168 56 150 92Q111 82 87 58Q63 82 24 92Z"/>
+            <path d="M30 64Q43 33 73 32M103 32Q132 36 143 65" stroke="#a7755c" fill="none"/>
+          </g>
+        </g>
+
+        <g id="back-hair">
+          <path class="long" fill="#613d31" d="M17 89Q9 144 16 206Q85 221 158 206Q165 142 157 89Z"/>
+          <g class="buns" fill="#58352c">
+            <circle cx="30" cy="32" r="25"/>
+            <circle cx="144" cy="32" r="25"/>
+          </g>
+        </g>
+
+        <symbol id="student" viewBox="0 0 174 316">
+          <g stroke="#403329" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round">
+            <ellipse cx="89" cy="306" rx="63" ry="8" fill="#624230" opacity=".12" stroke="none"/>
+            <use href="#left-leg"/>
+            <use href="#right-leg"/>
+            <g>
+              <use href="#back-hair"/>
+              <use href="#left-arm"/>
+              <use href="#right-arm"/>
+              <use href="#student-body"/>
+              <use href="#student-head"/>
+            </g>
+          </g>
+        </symbol>
+      </defs>
+    </svg>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 736 644' preserveAspectRatio='none'>
+  <defs>
+    <pattern id='panels' width='94' height='98' patternUnits='userSpaceOnUse' y='374'>
+      <rect x='9' y='17' width='76' height='58' rx='4' fill='#e6d7c5' stroke='#be9e6f' stroke-width='1.6'/>
+    </pattern>
+  </defs>
+  <path fill='#f4ece0' d='M0 0h736v644H0z'/>
+  <path fill='#ecdfcc' d='M0 374h736v96H0z'/>
+  <path fill='url(#panels)' d='M0 374h736v96H0z'/>
+  <path stroke='#c6a46c' stroke-width='6' d='M0 377H736'/>
+  <path fill='#e9cead' d='M0 470h736v174H0z'/>
+  <path stroke='#b79a7b' stroke-width='1.2' fill='none' d='M0 470H736M0 518H736M0 576H736M36 470L0 501M94 470L0 568M152 470L0 637M206 470L80 644M261 470L175 644M316 470L270 644M370 470L365 644M426 470L460 644M482 470L555 644M538 470L650 644M594 470L736 634M650 470L736 560M706 470L736 496'/>
+  <g stroke='#9e7854'>
+    <path fill='#bddbe2' stroke-width='8' d='M46 388V210a61 64 0 0 1 122 0V388Z'/>
+    <path fill='none' stroke-width='5' d='M107 146V390M44 218H168M44 273H168M44 336H168'/>
+  </g>
+  <path stroke='#3c352e' stroke-width='2' fill='#c9a681' d='M39 385H175V397H39Z'/>
+  <path stroke='#fff3d9' stroke-width='7' stroke-linecap='round' d='M78 204l-15 25m88 28-29 45'/>
+  <path fill='#fff4cb' opacity='.52' d='M149 180L688 509 514 574 149 293Z'/>
+  <path fill='#e0e5cf' opacity='.62' stroke='#b4b69d' d='M233 321a135 169 0 1 0 270 0 135 169 0 1 0-270 0'/>
+  <path stroke='#3c352e' stroke-width='2.3' fill='#faf5eb' d='M596 193q1 10 13 13-12 2-13 13-3-11-14-13 11-3 14-13ZM194 272q2 7 9 9-7 2-9 10-2-8-10-10 8-2 10-9Z'/>
+</svg>

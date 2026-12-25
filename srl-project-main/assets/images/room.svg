@@ -1,0 +1,19 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1280 648' preserveAspectRatio='none'>
+  <defs>
+    <pattern id='panel' width='106' height='110' patternUnits='userSpaceOnUse' y='372'>
+      <rect x='12' y='18' width='92' height='87' rx='3' stroke='#c9ae85' stroke-width='1.5' fill='none'/>
+    </pattern>
+  </defs>
+  <path fill='#f4ece0' d='M0 0h1280v648H0z'/>
+  <path fill='#e4d7c5' d='M0 372h1280v127H0z'/>
+  <path fill='url(#panel)' d='M0 372h1280v110H0z'/>
+  <path stroke='#c6a46c' stroke-width='7' d='M0 372H1280'/>
+  <path fill='#e2c49f' d='M0 499h1280v149H0z'/>
+  <path stroke='#b49773' stroke-width='1.2' fill='none' d='M0 499H1280M0 554H1280M0 609H1280M99 499L0 560M180 499L0 641M261 499L56 648M342 499L160 648M423 499L264 648M470 499L368 648M525 499L472 648M580 499L576 648M635 499L680 648M690 499L784 648M745 499L888 648M800 499L992 648M880 499L1096 648M962 499L1200 648M1044 499L1280 628M1126 499L1280 579M1210 499L1280 549'/>
+  <path fill='#bcdae5' stroke='#b58961' stroke-width='7' d='M1142 337V166a54 55 0 0 1 108 0V337Z'/>
+  <path fill='#cbd1ad' d='M1145 333V258Q1162 238 1190 251T1247 248V333Z'/>
+  <path fill='none' stroke='#ae8157' stroke-width='5' d='M1195 112V337M1142 177H1250M1142 227H1250M1142 282H1250'/>
+  <path stroke='#3c352e' fill='#c8a580' d='M1138 334h115v12h-115z'/>
+  <path stroke='#fff9e6' stroke-width='6' stroke-linecap='round' d='M1179 181l-22 29m78 22-22 29'/>
+  <path fill='#fff1ca' opacity='.5' d='M1143 181L1255 273 1110 604 796 545Z'/>
+</svg>

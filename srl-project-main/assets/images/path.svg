@@ -1,0 +1,36 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 536' preserveAspectRatio='none'>
+  <defs>
+    <path id='cloud' d='M0 47Q-14 24 13 24 11 5 33 3 55-9 74 10 97 2 114 17 145 14 150 34 152 46 126 46Z'/>
+    <ellipse id='stone' rx='17' ry='5.5'/>
+    <ellipse id='chip' rx='10' ry='7'/>
+  </defs>
+  <g stroke='#879b98' fill='#fffdf8'>
+    <use href='#cloud' x='54' y='24'/>
+    <use href='#cloud' x='352' y='45'/>
+  </g>
+  <g stroke='#bba989' fill='#d2bfa2'>
+    <use href='#stone' x='134' y='460'/>
+    <use href='#stone' x='358' y='410'/>
+    <use href='#stone' x='325' y='441'/>
+    <use href='#stone' x='454' y='396'/>
+    <use href='#stone' x='248' y='484'/>
+    <use href='#stone' x='210' y='522'/>
+    <use href='#stone' x='402' y='507'/>
+    <use href='#stone' x='525' y='458'/>
+    <use href='#stone' x='93' y='487'/>
+    <use href='#chip' x='177' y='437'/>
+    <use href='#chip' x='430' y='461'/>
+    <use href='#chip' x='560' y='488'/>
+    <g fill='#e4d6be'>
+      <use href='#chip' x='23' y='408'/>
+      <use href='#chip' x='57' y='509'/>
+      <use href='#chip' x='316' y='426'/>
+      <use href='#chip' x='146' y='402'/>
+      <use href='#stone' x='506' y='438'/>
+      <use href='#chip' x='252' y='499'/>
+      <use href='#chip' x='448' y='480'/>
+      <use href='#stone' x='513' y='525'/>
+      <use href='#chip' x='579' y='407'/>
+    </g>
+  </g>
+</svg>

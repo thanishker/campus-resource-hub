@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 110 70'>
+  <g stroke='#3c352e' stroke-width='2' fill='#f9e9cc'>
+    <path d='M2 2H108V68H2Z'/>
+    <path d='M3 67L55 22 107 67M2 2 55 43 108 2'/>
+    <circle cx='55' cy='38' r='11' fill='#ac5d50'/>
+    <path stroke='#e6b9a4' d='M49 38h12M55 32v12'/>
+  </g>
+</svg>
